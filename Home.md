@@ -1,1 +1,10 @@
-Welcome to the llm-model-bench wiki!
+# llm-model-bench wiki
+
+내부망 로컬 LLM(LM Studio, Ollama, OpenAI 호환) 벤치마크 도구의 위키입니다.
+
+- 원래 계획: 여러 사람이 각자 돌린 벤치 결과를 여기에 익명으로 모아 비교하는 용도.
+- 그 외에도, 벤치를 돌리다 발견한 모델별 특이 동작(하네스 버그가 아니라 모델 자체 특성으로 확인된 것)을 기록해 둡니다 — 다른 사람이 같은 현상을 보고 당황하지 않도록.
+
+## 페이지
+
+- [[Notable-Findings]] — 모델별 특이사항 로그
